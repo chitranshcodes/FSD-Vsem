@@ -1,0 +1,10 @@
+body{
+    background-color: aqua;
+    color: black;
+    font-style: oblique;
+    font-size: 40px;
+    text-align: center;
+}
+div~div{
+    background-color: blanchedalmond
+}
