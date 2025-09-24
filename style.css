@@ -294,3 +294,12 @@ nav ul li a {
     height: 30px;
     margin-bottom: 10px;
 }
+button{
+    font-size: xx-large;
+}
+#message{
+    text-align: center;
+    background-color: yellowgreen;
+    padding: 49%;
+    font-size: larger;
+}
